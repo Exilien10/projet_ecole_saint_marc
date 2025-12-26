@@ -1,0 +1,27 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<h1>Liste des inscriptions</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th>Élève</th>
+      <th>Classe</th>
+      <th>Année</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for i in inscription_list %}
+    <tr>
+      <td>{{ i.eleve }}</td>
+      <td>{{ i.classe }}</td>
+      <td>{{ i.annee }}</td>
+      <td><a class="btn btn-sm btn-primary" href="{% url 'gestion_ecole:inscription_detail' i.pk %}">Voir</a></td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="4">Aucune inscription.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

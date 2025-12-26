@@ -1,0 +1,27 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<h1>Liste des parents</h1>
+<table class="table">
+  <thead>
+    <tr>
+      <th>Nom</th>
+      <th>Prénom</th>
+      <th>Téléphone</th>
+      <th></th>
+    </tr>
+  </thead>
+  <tbody>
+  {% for p in parent_list %}
+    <tr>
+      <td>{{ p.nom }}</td>
+      <td>{{ p.prenom }}</td>
+      <td>{{ p.tel }}</td>
+      <td><a class="btn btn-sm btn-primary" href="{% url 'gestion_ecole:parent_detail' p.pk %}">Voir</a></td>
+    </tr>
+  {% empty %}
+    <tr><td colspan="4">Aucun parent.</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+{% endblock %}

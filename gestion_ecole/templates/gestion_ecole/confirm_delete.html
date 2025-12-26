@@ -1,0 +1,13 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<div class="container mt-4">
+  <h2>Supprimer</h2>
+  <p>Voulez-vous vraiment supprimer: <strong>{{ object }}</strong> ?</p>
+  <form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Confirmer la suppression</button>
+    <a href="{{ cancel_url|default:'/' }}" class="btn btn-secondary">Annuler</a>
+  </form>
+</div>
+{% endblock %}

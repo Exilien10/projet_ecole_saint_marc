@@ -1,0 +1,12 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<h1>Détail du cours</h1>
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">{{ cours.nom }}</h5>
+    <p class="card-text">Coefficient: {{ cours.coefficient }}</p>
+    <a class="btn btn-secondary" href="{% url 'gestion_ecole:cours_list' %}">Retour</a>
+  </div>
+</div>
+{% endblock %}

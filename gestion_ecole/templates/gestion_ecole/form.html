@@ -1,0 +1,26 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<div class="container mt-4">
+  <h2>{{ title }}</h2>
+  <form method="post" novalidate>
+    {% csrf_token %}
+    <div class="mb-3">
+      {% for field in form %}
+        <div class="mb-3">
+          {{ field.label_tag }}
+          {{ field }}
+          {% if field.errors %}
+            <div class="text-danger small">{{ field.errors }}</div>
+          {% endif %}
+          {% if field.help_text %}
+            <div class="form-text">{{ field.help_text }}</div>
+          {% endif %}
+        </div>
+      {% endfor %}
+    </div>
+    <button type="submit" class="btn btn-primary">Enregistrer</button>
+    <a href="{{ cancel_url|default:'/' }}" class="btn btn-secondary">Annuler</a>
+  </form>
+</div>
+{% endblock %}

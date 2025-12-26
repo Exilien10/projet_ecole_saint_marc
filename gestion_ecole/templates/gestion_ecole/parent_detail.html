@@ -1,0 +1,13 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<h1>Détail du parent</h1>
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">{{ parent.nom }} {{ parent.prenom }}</h5>
+    <p class="card-text">Adresse: {{ parent.adresse }}</p>
+    <p class="card-text">Téléphone: {{ parent.tel }}</p>
+    <a class="btn btn-secondary" href="{% url 'gestion_ecole:parent_list' %}">Retour</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,13 @@
+{% extends 'gestion_ecole/base_template.html' %}
+
+{% block content %}
+<h1>Détail de l'élève</h1>
+<div class="card">
+  <div class="card-body">
+    <h5 class="card-title">{{ eleve.nom }} {{ eleve.prenom }}</h5>
+    <p class="card-text">Né(e) le: {{ eleve.date_naiss }} à {{ eleve.lieu_naiss }}</p>
+    <p class="card-text">Parent: {{ eleve.parent }}</p>
+    <a class="btn btn-secondary" href="{% url 'gestion_ecole:eleve_list' %}">Retour</a>
+  </div>
+</div>
+{% endblock %}
