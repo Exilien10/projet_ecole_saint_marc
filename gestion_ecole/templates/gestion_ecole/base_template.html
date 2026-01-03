@@ -20,7 +20,7 @@
 
 		<nav class="navbar navbar-expand-lg bg-body-tertiary">
 		<div class="container-fluid">
-			<a class="navbar-brand" href="">Bethleem</a>
+			<a class="navbar-brand" href="{% url 'gestion_ecole:index' %}">Ecole Saint Marc c'est la refference</a>
 			<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 			<span class="navbar-toggler-icon"></span>
 			</button>
@@ -41,32 +41,175 @@
 				</li>
 	<!-- Dropdown menu for the nomination -->
 				<li class="nav-item dropdown">
-					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-						Nomination
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Professeurs
 					</a>
 					<ul class="dropdown-menu">
-						<li><a class="dropdown-item" href="#">Département</a></li>
-						<li><a class="dropdown-item" href="#">Poste</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
 						<li><hr class="dropdown-divider"></li>
-						<li><a class="dropdown-item" href="#">Rapport de Nomination</a></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+					<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Eleves
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:eleve_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:eleve_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport d'eleves</a></li>
+					</ul>
+				</li>
+					<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="s" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Classes
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:classe_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:classe_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport de la classe</a></li>
 					</ul>
 				</li>
 				
-				<!-- Dropdown menu for churches -->
+	<!-- Dropdown menu for the nomination -->
 				<li class="nav-item dropdown">
 					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-						Églises
+						inscription
 					</a>
 					<ul class="dropdown-menu">
-						<li><a class="dropdown-item" href="">Ajouter</a></li>
-						<li><a class="dropdown-item" href="">Lister</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
 					</ul>
 				</li>
 
-				
-				<li class="nav-item">
-					<a class="nav-link disabled" aria-disabled="true">Pasteur</a>
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Horaire
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
 				</li>
+			 
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Enseig
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Regularite
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Paiement
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+					Evaluation
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						CoursEleves
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Frais
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+				<!-- Dropdown menu for the nomination -->
+				<li class="nav-item dropdown">
+					<a class="nav-link dropdown-toggle" href="" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+						Cours
+					</a>
+					<ul class="dropdown-menu">
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_create' %}">Ajouter</a></li>
+						<li><a class="dropdown-item" href="{% url 'gestion_ecole:professeur_list' %}">Lister</a></li>
+						<li><a class="dropdown-item" href="#">Modifier</a></li>
+						<li><a class="dropdown-item" href="#">Supprimer</a></li>
+						<li><hr class="dropdown-divider"></li>
+						<li><a class="dropdown-item" href="#">Rapport du professeur</a></li>
+					</ul>
+				</li>
+
 			</ul>
 			<form class="d-flex" role="search">
 				<input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
